@@ -1,8 +1,24 @@
-# React + Vite
+# Analytics Dashboard — Tableau de bord React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Intégration d'une maquette **Figma** en tableau de bord analytique interactif avec graphiques dynamiques (**Chart.js** et **Recharts**), déployé sur Vercel.
 
-Currently, two official plugins are available:
+- **Démo en ligne** : [figma-alkaly.vercel.app](https://figma-alkaly.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Stack technique
+
+- **Front-end** : React, Vite, React Router, Tailwind CSS
+- **Visualisation de données** : Chart.js, Recharts
+- **Déploiement** : Vercel
+
+## Installation locale
+
+```bash
+git clone https://github.com/mbackeabdoul/analytics-dashboard-react.git
+cd analytics-dashboard-react
+npm install
+npm run dev
+```
+
+## Auteur
+
+**Abdoul Khoudoss Mbacké** — [Portfolio](https://abdoulkhoudoss.netlify.app) · [LinkedIn](https://www.linkedin.com/in/abdou-khoudoss-mbacke-bb7746185/)
